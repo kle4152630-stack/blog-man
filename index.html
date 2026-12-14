@@ -64,6 +64,7 @@
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-emerald-500 inline-block"></span>발행완료</span>
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-amber-400 inline-block"></span>임시저장</span>
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-blue-500 inline-block"></span>원고대기</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-violet-500 inline-block"></span>예약</span>
         </div>
       </div>
 
@@ -122,9 +123,10 @@
 
         <div>
           <p class="text-xs font-semibold text-slate-500 mb-1.5">진행 상태 바로 변경</p>
-          <div class="grid grid-cols-3 gap-2 text-xs font-bold">
+          <div class="grid grid-cols-4 gap-2 text-xs font-bold">
             <button data-set-status="원고대기" type="button" class="status-btn py-2.5 rounded-xl border border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100">📝 원고대기</button>
             <button data-set-status="임시저장" type="button" class="status-btn py-2.5 rounded-xl border border-amber-200 bg-amber-50 text-amber-700 hover:bg-amber-100">💾 임시저장</button>
+            <button data-set-status="예약" type="button" class="status-btn py-2.5 rounded-xl border border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100">⏰ 예약</button>
             <button data-set-status="발행완료" type="button" class="status-btn py-2.5 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100">✅ 발행완료</button>
           </div>
         </div>
@@ -199,7 +201,8 @@
     const STATUS_STYLE = {
       '발행완료': 'bg-emerald-500 text-white',
       '임시저장': 'bg-amber-400 text-slate-900',
-      '원고대기': 'bg-blue-500 text-white'
+      '원고대기': 'bg-blue-500 text-white',
+      '예약': 'bg-violet-500 text-white'
     };
 
     let DATA_BY_DATE = {
@@ -300,7 +303,7 @@
         cell.className = `cal-cell text-left rounded-xl border p-1.5 sm:p-2 min-h-[72px] sm:min-h-[92px] flex flex-col justify-between bg-white ${isActive ? 'active' : 'border-slate-200'}`;
 
         const miniTiles = items.slice(0, 10).map(it => {
-          const color = it.status === '발행완료' ? 'bg-emerald-500' : (it.status === '임시저장' ? 'bg-amber-400' : 'bg-blue-500');
+          const color = it.status === '발행완료' ? 'bg-emerald-500' : (it.status === '임시저장' ? 'bg-amber-400' : (it.status === '예약' ? 'bg-violet-500' : 'bg-blue-500'));
           return `<span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-[3px] ${color} inline-block" title="${it.account}: ${it.title}"></span>`;
         }).join('');
 
@@ -346,7 +349,7 @@
 
       const stWrap = document.getElementById('status-filters');
       stWrap.innerHTML = '';
-      ['ALL', '원고대기', '임시저장', '발행완료'].forEach(st => {
+      ['ALL', '원고대기', '임시저장', '예약', '발행완료'].forEach(st => {
         const btn = document.createElement('button');
         btn.type = 'button';
         const active = state.selectedStatus === st;
