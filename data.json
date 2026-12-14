@@ -405,6 +405,22 @@
         "youtubeUrl": "https://www.youtube.com/watch?v=W1kDOqqWNiw"
       },
       {
+        "id": "2026-12-14-kle-08",
+        "account": "kle",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "홈판형",
+        "cat": "드라마·방송",
+        "thumbTag": "드라마·방송",
+        "thumbSub": "최유리 콘서트 박진영 깜짝 등…",
+        "thumbUrl": "./boards/2026-12-14/kle_08_%EC%B5%9C%EC%9C%A0%EB%A6%AC%EB%B0%95%EC%A7%84%EC%98%81%EC%BD%98%EC%84%9C%ED%8A%B8_thumb.png",
+        "boardUrl": "./boards/2026-12-14/kle_08_%EC%B5%9C%EC%9C%A0%EB%A6%AC%EB%B0%95%EC%A7%84%EC%98%81%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "최유리 콘서트 박진영 깜짝 등장 비하인드와 듀엣 셋리스트, 5,270만 뷰 무대가 다시 열렸다",
+        "status": "원고대기",
+        "icon": "📺",
+        "youtubeUrl": "https://www.youtube.com/watch?v=to3sjq-CAvA"
+      },
+      {
         "id": "2026-12-14-hs-01",
         "account": "hs",
         "num": 1,
@@ -520,6 +536,22 @@
         "shop": "hs3619220 본인 링크 3종 묶음 (10~18%)"
       },
       {
+        "id": "2026-12-14-hs-08",
+        "account": "hs",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "홈판형",
+        "cat": "이슈·패션",
+        "thumbTag": "이슈·패션",
+        "thumbSub": "2026 다비치 콘서트 IN …",
+        "thumbUrl": "./boards/2026-12-14/hs_08_%EB%8B%A4%EB%B9%84%EC%B9%98%EC%BD%98%EC%84%9C%ED%8A%B8_thumb.png",
+        "boardUrl": "./boards/2026-12-14/hs_08_%EB%8B%A4%EB%B9%84%EC%B9%98%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "2026 다비치 콘서트 IN OUR SCENES 셋리스트와 후기, 360도 무대부터 앙코르·게스트까지 총정리",
+        "status": "원고대기",
+        "icon": "👗",
+        "youtubeUrl": "https://www.youtube.com/watch?v=IRfrTBAyRb0"
+      },
+      {
         "id": "2026-12-14-kswa-01",
         "account": "kswa",
         "num": 1,
@@ -623,6 +655,21 @@
         "boardUrl": "./boards/2026-12-14/kswa_7_samsung_q4_dividend.html",
         "title": "삼성전자 4분기 배당금 기준일·지급일 총정리, 12월 말 배당락 전 매수 마감일과 세금 계산법",
         "status": "임시저장",
+        "icon": "📈"
+      },
+      {
+        "id": "2026-12-14-kswa-08",
+        "account": "kswa",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "홈판형",
+        "cat": "생활경제·세금",
+        "thumbTag": "생활경제·세금",
+        "thumbSub": "2026 운전면허증 갱신 기간…",
+        "thumbUrl": "./boards/2026-12-14/kswa_08_%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88%EC%A6%9D%EA%B0%B1%EC%8B%A0_thumb.png",
+        "boardUrl": "./boards/2026-12-14/kswa_08_%EC%9A%B4%EC%A0%84%EB%A9%B4%ED%97%88%EC%A6%9D%EA%B0%B1%EC%8B%A0_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "2026 운전면허증 갱신 기간과 온라인 신청 방법, 사진 규격·수수료·과태료 피하는 법 총정리",
+        "status": "원고대기",
         "icon": "📈"
       },
       {
@@ -732,6 +779,21 @@
         "icon": "🌐"
       },
       {
+        "id": "2026-12-14-google-08",
+        "account": "구글",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "검색형",
+        "cat": "해외여행",
+        "thumbTag": "해외여행",
+        "thumbSub": "노르웨이 킹크랩 투어·북유럽 …",
+        "thumbUrl": "./boards/2026-12-14/google_08_%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%98%A4%EB%A1%9C%EB%9D%BC%ED%82%B9%ED%81%AC%EB%9E%A9_thumb.jpg",
+        "boardUrl": "./boards/2026-12-14/google_08_%EB%85%B8%EB%A5%B4%EC%9B%A8%EC%9D%B4%EC%98%A4%EB%A1%9C%EB%9D%BC%ED%82%B9%ED%81%AC%EB%9E%A9_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "노르웨이 킹크랩 투어·북유럽 겨울 오로라 여행 비용과 예약 가이드, 준비물·현지 팁 총정리",
+        "status": "원고대기",
+        "icon": "🌐"
+      },
+      {
         "id": "2026-12-14-sports-01",
         "account": "스포츠",
         "num": 1,
@@ -835,6 +897,21 @@
         "boardUrl": "./boards/2026-12-14/20261214_sports_7_parktaejun.html",
         "title": "박태준이 1부 제의 뿌리치고 수원삼성 이정효 감독 택한 진짜 이유, 2027 K리그 승격 전력 변화",
         "status": "임시저장",
+        "icon": "⚾"
+      },
+      {
+        "id": "2026-12-14-sports-08",
+        "account": "스포츠",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "홈판형",
+        "cat": "KBO",
+        "thumbTag": "KBO",
+        "thumbSub": "140km 중반 뿌리던 삼성 …",
+        "thumbUrl": "./boards/2026-12-14/sports_08_%EC%A0%95%EC%9D%B8%EC%9A%B1%EA%B7%BC%ED%99%A9_thumb.png",
+        "boardUrl": "./boards/2026-12-14/sports_08_%EC%A0%95%EC%9D%B8%EC%9A%B1%EA%B7%BC%ED%99%A9_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "140km 중반 뿌리던 삼성 유망주였는데... 알고 보니 지금 이 직업으로 대박 났네",
+        "status": "원고대기",
         "icon": "⚾"
       },
       {
@@ -945,9 +1022,24 @@
         "title": "\"의심해서 미안하다...\" 12월 다이소 가면 남들 카트에 꼭 담겨 있는 5가지",
         "status": "임시저장",
         "icon": "🛒"
+      },
+      {
+        "id": "2026-12-14-life-08",
+        "account": "라이프",
+        "num": 8,
+        "time": "익일 13:00",
+        "type": "홈판형",
+        "cat": "주말나들이·트렌드",
+        "thumbTag": "주말나들이·트렌드",
+        "thumbSub": "광화문 크리스마스 마켓·더현대…",
+        "thumbUrl": "./boards/2026-12-14/life_08_%EA%B4%91%ED%99%94%EB%AC%B8%EB%8D%94%ED%98%84%EB%8C%80%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_thumb.png",
+        "boardUrl": "./boards/2026-12-14/life_08_%EA%B4%91%ED%99%94%EB%AC%B8%EB%8D%94%ED%98%84%EB%8C%80%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "광화문 크리스마스 마켓·더현대 크리스마스 2026 사전예약·현장 웨이팅 줄이는 방문 꿀팁",
+        "status": "원고대기",
+        "icon": "🛒"
       }
     ]
   },
-  "updatedAt": "2026-12-14 22:11",
-  "generatedAt": "2026-12-14T22:11:25"
+  "updatedAt": "2026-12-14 22:29",
+  "generatedAt": "2026-12-14T22:29:19"
 }
