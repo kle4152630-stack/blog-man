@@ -556,7 +556,7 @@
           'google': '구글', '구글': '구글', 'blogger': '구글'
         };
         if (raw && aliasMap[raw]) {
-          state.accountFilter = aliasMap[raw];
+          state.selectedAccount = aliasMap[raw];
         }
       } catch (e) {}
     }
