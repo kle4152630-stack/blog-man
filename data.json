@@ -368,7 +368,7 @@
         "thumbUrl": "./boards/2026-12-14/kle_5_kimjanghoon_thumb.png",
         "boardUrl": "./boards/2026-12-14/kle_5_kimjanghoon_blinddate.html",
         "title": "김장훈 소개팅녀 정체와 방송 풀스토리, 60대 가수가 진심으로 설렌 결정적 장면 정리",
-        "status": "예약발행",
+        "status": "발행완료",
         "icon": "💘",
         "youtubeUrl": "https://www.youtube.com/watch?v=kt3N_rEQpC4"
       },
@@ -1041,5 +1041,5 @@
     ]
   },
   "updatedAt": "2026-12-15 07:05",
-  "generatedAt": "2026-12-15T07:05:08"
+  "generatedAt": "2026-12-15T07:05:16"
 }
