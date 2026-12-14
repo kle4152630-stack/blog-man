@@ -38,6 +38,12 @@
         <span id="summary-badge" class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 font-semibold text-emerald-300">
           2026-12-14 · 발행 0/18
         </span>
+        <span id="sync-status" class="px-2.5 py-1 rounded-full bg-slate-800 border border-slate-700 font-semibold text-amber-300">
+          🟡 샘플 모드
+        </span>
+        <button id="btn-refresh-data" type="button" class="px-2.5 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 font-semibold transition">
+          🔄 새로고침
+        </button>
         <button id="btn-toggle-cal" type="button" class="px-3 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-500 font-semibold transition">
           달력 접기/펼치기
         </button>
@@ -196,7 +202,7 @@
       '원고대기': 'bg-blue-500 text-white'
     };
 
-    const DATA_BY_DATE = {
+    let DATA_BY_DATE = {
       '2026-12-12': [
         { id: '1212-1', account: 'kle', num: 1, time: '15:00', type: '검색형', cat: '드라마·방송', thumbTag: '드라마 기본정보', thumbSub: '신의 구슬 · OTT 총정리', title: '드라마 〈신의 구슬〉 기본정보·몇부작·출연진·OTT 다시보기, 4060 시청자가 열광하는 이유', status: '발행완료', icon: '📺' },
         { id: '1212-2', account: 'hs', num: 1, time: '15:00', type: '홈판형', cat: '이슈·패션', thumbTag: '커플 근황·룩', thumbSub: '한지민 ♥ 최정훈', title: '한지민 ♥ 최정훈 커플 최근 근황, 10살 연상연하 커플의 겨울 데일리룩과 연말 행보', status: '발행완료', icon: '👗' },
@@ -377,12 +383,16 @@
       filtered.forEach(item => {
         const acc = ACCOUNTS[item.account];
         const card = document.createElement('article');
-        card.className = 'tile-card rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col';
+        const isPublished = item.status === '발행완료';
+        card.className = isPublished
+          ? 'tile-card rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden flex flex-col opacity-50 grayscale-[45%] hover:opacity-85 transition-opacity'
+          : 'tile-card rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col';
 
         card.innerHTML = `
           <!-- 16:9 Thumbnail Preview Area (real thumbUrl replaces inner mockup when connected) -->
-          <div class="thumb-area cursor-pointer relative aspect-[16/9] w-full bg-gradient-to-br ${acc.bg} thumb-pattern p-3 flex flex-col justify-between text-white">
-            <div class="flex items-center justify-between gap-1.5">
+          <div class="thumb-area cursor-pointer relative aspect-[16/9] w-full bg-gradient-to-br ${acc.bg} thumb-pattern p-3 flex flex-col justify-between text-white overflow-hidden">
+            ${item.thumbUrl ? `<img src="${item.thumbUrl}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-90" loading="lazy" /><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/40"></div>` : ''}
+            <div class="relative z-10 flex items-center justify-between gap-1.5">
               <span class="px-2 py-0.5 rounded-md bg-black/40 backdrop-blur-xs text-[11px] font-extrabold">${acc.label} #${item.num} · ${item.time}</span>
               <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold shadow-xs ${STATUS_STYLE[item.status]}">${item.status}</span>
             </div>
@@ -489,12 +499,42 @@
     function loadSavedStatuses() {
       try {
         const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
-        Object.keys(MOCK_DATA).forEach(dateKey => {
-          (MOCK_DATA[dateKey] || []).forEach(item => {
+        Object.keys(DATA_BY_DATE).forEach(dateKey => {
+          (DATA_BY_DATE[dateKey] || []).forEach(item => {
             if (saved[item.id]) item.status = saved[item.id];
           });
         });
       } catch (e) {}
+    }
+    async function loadRemoteData(manual = false) {
+      const badge = document.getElementById('sync-status');
+      try {
+        const res = await fetch(`./data.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) throw new Error('no data.json');
+        const json = await res.json();
+        const remoteMap = json.dates || json;
+        if (remoteMap && typeof remoteMap === 'object' && Object.keys(remoteMap).length > 0) {
+          DATA_BY_DATE = remoteMap;
+          const dateKeys = Object.keys(DATA_BY_DATE).sort();
+          if (!DATA_BY_DATE[state.selectedDate] && dateKeys.length > 0) {
+            state.selectedDate = dateKeys[dateKeys.length - 1];
+          }
+          loadSavedStatuses();
+          renderAll();
+          if (badge) {
+            const updatedAt = json.updatedAt ? ` (${json.updatedAt})` : '';
+            badge.textContent = `🟢 실시간 연동${updatedAt}`;
+            badge.className = 'px-2.5 py-1 rounded-full bg-emerald-900/70 border border-emerald-500/40 font-semibold text-emerald-200';
+          }
+          if (manual) showToast('🔄 최신 원고 목록(data.json)을 불러왔습니다!');
+          return;
+        }
+      } catch (e) {
+        if (badge) {
+          badge.textContent = '🟡 샘플 모드 (data.json 대기)';
+        }
+        if (manual) showToast('아직 data.json이 연결되지 않아 샘플 목록을 표시합니다.');
+      }
     }
     function saveStatus(id, status) {
       try {
@@ -541,11 +581,19 @@
 
     document.getElementById('btn-copy-body').addEventListener('click', () => {
       if (!state.activeItem) return;
-      const sampleBody = `[${state.activeItem.account}] ${state.activeItem.title}\n\n(실제 원고 연결 시 여기에 본문·사진·표·해시태그가 1클릭으로 복사됩니다.)`;
-      copyText(sampleBody, '💚 본문이 복사되었습니다! 에디터에 바로 붙여넣기 하세요.');
+      if (state.activeItem.boardUrl) {
+        window.open(state.activeItem.boardUrl, '_blank', 'noopener');
+        showToast('📄 스튜디오 보드를 새 탭에서 열었습니다! 상단 [네이버 본문과 사진 복사]를 누르세요.');
+        return;
+      }
+      const bodyToCopy = state.activeItem.bodyText || `[${state.activeItem.account}] ${state.activeItem.title}\n\n(실제 원고 연결 시 여기에 본문이 복사됩니다.)`;
+      copyText(bodyToCopy, '💚 본문이 복사되었습니다! 에디터에 바로 붙여넣기 하세요.');
     });
 
+    document.getElementById('btn-refresh-data').addEventListener('click', () => loadRemoteData(true));
+
     renderAll();
+    loadRemoteData(false);
   </script>
 </body>
 </html>
