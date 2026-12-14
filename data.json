@@ -383,6 +383,21 @@
         "icon": "🎬"
       },
       {
+        "id": "2026-12-14-kle-07",
+        "account": "kle",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "홈판형",
+        "cat": "드라마·방송",
+        "thumbTag": "드라마·방송",
+        "thumbSub": "영화 〈가능한 사랑〉 줄거리·…",
+        "thumbUrl": "./boards/2026-12-14/kle_7_possible_love_thumb.png",
+        "boardUrl": "./boards/2026-12-14/kle_7_possible_love_review.html",
+        "title": "영화 〈가능한 사랑〉 줄거리·결말 해석과 관전 포인트, 관객 평점이 엇갈린 진짜 이유",
+        "status": "원고대기",
+        "icon": "📺"
+      },
+      {
         "id": "2026-12-14-hs-01",
         "account": "hs",
         "num": 1,
@@ -473,6 +488,22 @@
         "title": "2026 자라(ZARA) 겨울 세일 시작일·할인율 총정리, 품절 전에 먼저 담아야 할 아우터·니트 5가지",
         "status": "원고대기",
         "icon": "🛍️"
+      },
+      {
+        "id": "2026-12-14-hs-07",
+        "account": "hs",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "하이브리드형",
+        "cat": "이슈·패션",
+        "thumbTag": "선물 3가지 묶음",
+        "thumbSub": "1만·3만·5만 원대",
+        "thumbUrl": "./boards/2026-12-14/hs_7_christmas_handcream_thumb.png",
+        "boardUrl": "./boards/2026-12-14/hs_7_christmas_handcream_gift.html",
+        "title": "같은 핸드크림인데 왜 반응이 다를까? 1만·3만·5만 원대 크리스마스 선물 3가지",
+        "status": "원고대기",
+        "icon": "🎁",
+        "shop": "hs3619220 본인 링크 3종 묶음 (10~18%)"
       },
       {
         "id": "2026-12-14-kswa-01",
@@ -566,6 +597,21 @@
         "icon": "🎰"
       },
       {
+        "id": "2026-12-14-kswa-07",
+        "account": "kswa",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "홈판형",
+        "cat": "생활경제·세금",
+        "thumbTag": "생활경제·세금",
+        "thumbSub": "삼성전자 4분기 배당금 기준일…",
+        "thumbUrl": "./boards/2026-12-14/kswa_7_samsung_q4_dividend_thumb.png",
+        "boardUrl": "./boards/2026-12-14/kswa_7_samsung_q4_dividend.html",
+        "title": "삼성전자 4분기 배당금 기준일·지급일 총정리, 12월 말 배당락 전 매수 마감일과 세금 계산법",
+        "status": "원고대기",
+        "icon": "📈"
+      },
+      {
         "id": "2026-12-14-google-01",
         "account": "구글",
         "num": 1,
@@ -657,6 +703,21 @@
         "icon": "🚘"
       },
       {
+        "id": "2026-12-14-google-07",
+        "account": "구글",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "검색형",
+        "cat": "IT·구독절약",
+        "thumbTag": "IT·구독절약",
+        "thumbSub": "유튜브 프리미엄 2026 가격…",
+        "thumbUrl": "./boards/2026-12-14/20261214_google_7_youtube_premium_thumb.png",
+        "boardUrl": "./boards/2026-12-14/20261214_google_7_youtube_premium.html",
+        "title": "유튜브 프리미엄 2026 가격·통신사 할인·가족요금제 대안 비교, 합법적으로 월 요금 줄이는 3가지 방법",
+        "status": "원고대기",
+        "icon": "🌐"
+      },
+      {
         "id": "2026-12-14-sports-01",
         "account": "스포츠",
         "num": 1,
@@ -746,6 +807,21 @@
         "title": "야구 카드 한 장이 무려 16억 원? 김병현이 직접 뽑고도 믿지 못한 정체",
         "status": "원고대기",
         "icon": "🃏"
+      },
+      {
+        "id": "2026-12-14-sports-07",
+        "account": "스포츠",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "홈판형",
+        "cat": "K리그·해외축구",
+        "thumbTag": "K리그·해외축구",
+        "thumbSub": "박태준이 1부 제의 뿌리치고 …",
+        "thumbUrl": "./boards/2026-12-14/20261214_sports_7_parktaejun_thumb.png",
+        "boardUrl": "./boards/2026-12-14/20261214_sports_7_parktaejun.html",
+        "title": "박태준이 1부 제의 뿌리치고 수원삼성 이정효 감독 택한 진짜 이유, 2027 K리그 승격 전력 변화",
+        "status": "원고대기",
+        "icon": "⚾"
       },
       {
         "id": "2026-12-14-life-01",
@@ -840,9 +916,24 @@
         "title": "12월 국내 온천 여행 BEST 3(포천 신북온천·화성 율암온천), 입장료·수질·가족탕 비교 정리",
         "status": "원고대기",
         "icon": "♨️"
+      },
+      {
+        "id": "2026-12-14-life-07",
+        "account": "라이프",
+        "num": 7,
+        "time": "익일 11:00",
+        "type": "홈판형",
+        "cat": "생활꿀팁·살림정보",
+        "thumbTag": "생활꿀팁·살림정보",
+        "thumbSub": "\"의심해서 미안하다...\" 1…",
+        "thumbUrl": "./boards/2026-12-14/20261214_life_7_daiso_5items_thumb.png",
+        "boardUrl": "./boards/2026-12-14/20261214_life_7_daiso_5items.html",
+        "title": "\"의심해서 미안하다...\" 12월 다이소 가면 남들 카트에 꼭 담겨 있는 5가지",
+        "status": "원고대기",
+        "icon": "🛒"
       }
     ]
   },
-  "updatedAt": "15:55",
-  "generatedAt": "2026-12-14T15:55:21"
+  "updatedAt": "16:19",
+  "generatedAt": "2026-12-14T16:19:06"
 }
