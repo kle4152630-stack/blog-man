@@ -866,7 +866,7 @@
         "thumbUrl": "./boards/2026-12-14/2026-12-14_sports_5_ssg_thumb.png",
         "boardUrl": "./boards/2026-12-14/2026-12-14_sports_5_ssg_protection_list.html",
         "title": "SSG 랜더스 FA 보호선수 20인 명단 예측, 투수·야수 핵심 보호 축과 보상선수 유출 시나리오",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "⚾"
       },
       {
@@ -1041,5 +1041,5 @@
     ]
   },
   "updatedAt": "2026-12-15 07:05",
-  "generatedAt": "2026-12-15T07:05:51"
+  "generatedAt": "2026-12-15T07:05:58"
 }
