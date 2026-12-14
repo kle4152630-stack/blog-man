@@ -305,6 +305,7 @@
         "title": "\"52세에 돌연 이혼 고백...\" 미우새서 처음 꺼낸 이원석의 6년 전 사연",
         "status": "발행완료",
         "icon": "🎤",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dThEEi1V3q8",
         "peak": true
       },
       {
@@ -320,7 +321,8 @@
         "boardUrl": "./boards/2026-12-14/kle_02_%EA%B9%80%ED%9D%AC%EC%84%A0%EB%86%80%EB%A9%B4%EB%AD%90%ED%95%98%EB%8B%88_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "벌써 50세인데 서울가요제 MC로 돌아온 이유... 놀면 뭐하니 김희선 반전 근황",
         "status": "발행완료",
-        "icon": "📺"
+        "icon": "📺",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dgjORNUeOLU"
       },
       {
         "id": "2026-12-14-kle-03",
@@ -335,7 +337,8 @@
         "boardUrl": "./boards/2026-12-14/kle_03_%EB%8C%80%EB%A6%AC%EC%88%98%EB%8A%A5_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "드라마 〈대리수능〉 기본정보·출연진·몇부작 정리, 엄지원과 배현성·차강윤 호흡이 기대되는 이유",
         "status": "발행완료",
-        "icon": "📺"
+        "icon": "📺",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ceAT7mPs5x0"
       },
       {
         "id": "2026-12-14-kle-04",
@@ -350,7 +353,8 @@
         "boardUrl": "./boards/2026-12-14/kle_04_%ED%80%B8%EA%B0%A4%EB%9F%AD%EC%8B%9C_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "첫 소절 듣자마자 판정단 다 일어났다? 복면가왕 퀸갤럭시, 알고 보니 이 가수였어",
         "status": "발행완료",
-        "icon": "🎭"
+        "icon": "🎭",
+        "youtubeUrl": "https://www.youtube.com/watch?v=aQ0xt4zMAt8"
       },
       {
         "id": "2026-12-14-kle-05",
@@ -364,8 +368,9 @@
         "thumbUrl": "./boards/2026-12-14/kle_5_kimjanghoon_thumb.png",
         "boardUrl": "./boards/2026-12-14/kle_5_kimjanghoon_blinddate.html",
         "title": "김장훈 소개팅녀 정체와 방송 풀스토리, 60대 가수가 진심으로 설렌 결정적 장면 정리",
-        "status": "예약",
-        "icon": "💘"
+        "status": "예약발행",
+        "icon": "💘",
+        "youtubeUrl": "https://www.youtube.com/watch?v=kt3N_rEQpC4"
       },
       {
         "id": "2026-12-14-kle-06",
@@ -379,8 +384,9 @@
         "thumbUrl": "",
         "boardUrl": "./boards/2026-12-14/kle_6_hope_alien_sequel.html",
         "title": "영화 〈호프〉 외계인 관계도·조인성 죽음 의미와 '호프2' 후속편 가능성 총정리",
-        "status": "예약",
-        "icon": "🎬"
+        "status": "예약발행",
+        "icon": "🎬",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ztqZZO-lLsE"
       },
       {
         "id": "2026-12-14-kle-07",
@@ -394,8 +400,9 @@
         "thumbUrl": "./boards/2026-12-14/kle_7_possible_love_thumb.png",
         "boardUrl": "./boards/2026-12-14/kle_7_possible_love_review.html",
         "title": "영화 〈가능한 사랑〉 줄거리·결말 해석과 관전 포인트, 관객 평점이 엇갈린 진짜 이유",
-        "status": "예약",
-        "icon": "📺"
+        "status": "예약발행",
+        "icon": "📺",
+        "youtubeUrl": "https://www.youtube.com/watch?v=W1kDOqqWNiw"
       },
       {
         "id": "2026-12-14-hs-01",
@@ -411,6 +418,7 @@
         "title": "신부보다 하객이 더 난리? 하정우 결혼식장 뒤집어놓은 50대 여배우 정체",
         "status": "발행완료",
         "icon": "🖤",
+        "youtubeUrl": "https://www.youtube.com/watch?v=VLhnUbNKbFQ",
         "peak": true
       },
       {
@@ -425,8 +433,9 @@
         "thumbUrl": "./boards/2026-12-14/hs_02_%EC%B0%A8%EC%A0%95%EC%9B%90%EB%93%9C%EB%A0%88%EC%8A%A4%EC%82%AC%EB%B3%B5_thumb.png",
         "boardUrl": "./boards/2026-12-14/hs_02_%EC%B0%A8%EC%A0%95%EC%9B%90%EB%93%9C%EB%A0%88%EC%8A%A4%EC%82%AC%EB%B3%B5_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "11살 연하 신부가 입은 드레스에 하객들 술렁... 알고 보니 평소 사복도 대박이네",
-        "status": "예약",
-        "icon": "👗"
+        "status": "예약발행",
+        "icon": "👗",
+        "youtubeUrl": "https://www.youtube.com/watch?v=b6V-8BpsQNY"
       },
       {
         "id": "2026-12-14-hs-03",
@@ -442,6 +451,7 @@
         "title": "아이유가 고른 15만 원대 선물... 여친 크리스마스 주얼리, 이거 하나면 실패 없네",
         "status": "발행완료",
         "icon": "💎",
+        "youtubeUrl": "https://www.youtube.com/watch?v=OMpUbsmeDO8",
         "shop": "hs3619220 본인 링크 (제이에스티나 목걸이 8%)"
       },
       {
@@ -457,7 +467,8 @@
         "boardUrl": "./boards/2026-12-14/hs_04_%EA%B9%80%ED%9D%AC%EC%84%A0%EA%B2%A8%EC%9A%B8%EC%B0%A9%EC%9E%A5_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "50세 맞아요? 20대 아이돌 옆에서도 기죽지 않은 김희선 겨울 착장 수준",
         "status": "발행완료",
-        "icon": "🧥"
+        "icon": "🧥",
+        "youtubeUrl": "https://www.youtube.com/watch?v=dgjORNUeOLU"
       },
       {
         "id": "2026-12-14-hs-05",
@@ -472,7 +483,8 @@
         "boardUrl": "./boards/2026-12-14/hs_5_kimsumin_marriage.html",
         "title": "\"이른 결혼 후회 없냐고요?\" 아나운서 김수민이 끝내 털어놓은 솔직한 한마디",
         "status": "임시저장",
-        "icon": "🎙️"
+        "icon": "🎙️",
+        "youtubeUrl": "https://www.youtube.com/watch?v=rimsIAMTDkg"
       },
       {
         "id": "2026-12-14-hs-06",
@@ -487,7 +499,8 @@
         "boardUrl": "./boards/2026-12-14/hs_6_zara_winter_sale_2026.html",
         "title": "2026 자라(ZARA) 겨울 세일 시작일·할인율 총정리, 품절 전에 먼저 담아야 할 아우터·니트 5가지",
         "status": "임시저장",
-        "icon": "🛍️"
+        "icon": "🛍️",
+        "youtubeUrl": "https://www.youtube.com/watch?v=ZK3v3JLVE6A"
       },
       {
         "id": "2026-12-14-hs-07",
@@ -503,6 +516,7 @@
         "title": "같은 핸드크림인데 왜 반응이 다를까? 1만·3만·5만 원대 크리스마스 선물 3가지",
         "status": "임시저장",
         "icon": "🎁",
+        "youtubeUrl": "https://www.youtube.com/watch?v=B12-p4Hacx4",
         "shop": "hs3619220 본인 링크 3종 묶음 (10~18%)"
       },
       {
@@ -934,6 +948,6 @@
       }
     ]
   },
-  "updatedAt": "21:09",
-  "generatedAt": "2026-12-14T21:09:01"
+  "updatedAt": "2026-12-14 22:08",
+  "generatedAt": "2026-12-14T22:08:19"
 }

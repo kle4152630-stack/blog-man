@@ -62,9 +62,11 @@
         </div>
         <div class="flex flex-wrap items-center gap-3 text-[11px] font-medium text-slate-600">
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-emerald-500 inline-block"></span>발행완료</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-violet-500 inline-block"></span>예약발행</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-cyan-600 inline-block"></span>검수완료</span>
+          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-rose-600 inline-block"></span>수정필요❌</span>
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-amber-400 inline-block"></span>임시저장</span>
           <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-blue-500 inline-block"></span>원고대기</span>
-          <span class="inline-flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-xs bg-violet-500 inline-block"></span>예약</span>
         </div>
       </div>
 
@@ -116,6 +118,11 @@
           <div><span class="text-slate-400 block">현재 상태</span><strong id="modal-status-label" class="text-slate-800"></strong></div>
         </div>
 
+        <div id="modal-fix-box" class="hidden p-3 rounded-xl bg-rose-100 border border-rose-300 text-xs text-rose-900">
+          <div class="font-bold mb-1">❌ 수정 필요 사유</div>
+          <div id="modal-fix-text" class="break-keep leading-relaxed"></div>
+        </div>
+
         <div id="modal-shop-box" class="hidden p-3 rounded-xl bg-rose-50 border border-rose-200 text-xs text-rose-800">
           <div class="font-bold mb-1">🛒 본인 계정 쇼핑커넥트 링크 포함</div>
           <div id="modal-shop-text" class="break-all"></div>
@@ -123,10 +130,12 @@
 
         <div>
           <p class="text-xs font-semibold text-slate-500 mb-1.5">진행 상태 바로 변경</p>
-          <div class="grid grid-cols-4 gap-2 text-xs font-bold">
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2 text-xs font-bold">
             <button data-set-status="원고대기" type="button" class="status-btn py-2.5 rounded-xl border border-blue-200 bg-blue-50 text-blue-700 hover:bg-blue-100">📝 원고대기</button>
             <button data-set-status="임시저장" type="button" class="status-btn py-2.5 rounded-xl border border-amber-200 bg-amber-50 text-amber-700 hover:bg-amber-100">💾 임시저장</button>
-            <button data-set-status="예약" type="button" class="status-btn py-2.5 rounded-xl border border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100">⏰ 예약</button>
+            <button data-set-status="수정필요" type="button" class="status-btn py-2.5 rounded-xl border border-rose-300 bg-rose-50 text-rose-700 hover:bg-rose-100">❌ 수정필요</button>
+            <button data-set-status="검수완료" type="button" class="status-btn py-2.5 rounded-xl border border-cyan-200 bg-cyan-50 text-cyan-700 hover:bg-cyan-100">🛡️ 검수완료</button>
+            <button data-set-status="예약발행" type="button" class="status-btn py-2.5 rounded-xl border border-violet-200 bg-violet-50 text-violet-700 hover:bg-violet-100">⏰ 예약발행</button>
             <button data-set-status="발행완료" type="button" class="status-btn py-2.5 rounded-xl border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100">✅ 발행완료</button>
           </div>
         </div>
@@ -139,6 +148,9 @@
             💚 본문 1클릭 복사
           </button>
         </div>
+        <button id="btn-copy-yt" type="button" class="hidden w-full py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs transition">
+          ▶ 공식 유튜브 URL 1클릭 복사
+        </button>
 
         <div class="grid grid-cols-2 gap-2">
           <a id="btn-open-editor" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 rounded-xl bg-blue-600 hover:bg-blue-500 text-white font-bold text-xs text-center transition">
@@ -200,9 +212,15 @@
 
     const STATUS_STYLE = {
       '발행완료': 'bg-emerald-500 text-white',
+      '예약발행': 'bg-violet-600 text-white',
+      '검수완료': 'bg-cyan-600 text-white',
+      '수정필요': 'bg-rose-600 text-white',
       '임시저장': 'bg-amber-400 text-slate-900',
-      '원고대기': 'bg-blue-500 text-white',
-      '예약': 'bg-violet-500 text-white'
+      '원고대기': 'bg-blue-500 text-white'
+    };
+    const STATUS_BADGE = {
+      '수정필요': '❌ 수정필요',
+      '검수완료': '🛡️ 검수완료'
     };
 
     let DATA_BY_DATE = {
@@ -303,7 +321,7 @@
         cell.className = `cal-cell text-left rounded-xl border p-1.5 sm:p-2 min-h-[72px] sm:min-h-[92px] flex flex-col justify-between bg-white ${isActive ? 'active' : 'border-slate-200'}`;
 
         const miniTiles = items.slice(0, 10).map(it => {
-          const color = it.status === '발행완료' ? 'bg-emerald-500' : (it.status === '임시저장' ? 'bg-amber-400' : (it.status === '예약' ? 'bg-violet-500' : 'bg-blue-500'));
+          const color = it.status === '발행완료' ? 'bg-emerald-500' : (it.status === '예약발행' ? 'bg-violet-500' : (it.status === '검수완료' ? 'bg-cyan-600' : (it.status === '수정필요' ? 'bg-rose-600' : (it.status === '임시저장' ? 'bg-amber-400' : 'bg-blue-500'))));
           return `<span class="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-[3px] ${color} inline-block" title="${it.account}: ${it.title}"></span>`;
         }).join('');
 
@@ -349,12 +367,12 @@
 
       const stWrap = document.getElementById('status-filters');
       stWrap.innerHTML = '';
-      ['ALL', '원고대기', '임시저장', '예약', '발행완료'].forEach(st => {
+      ['ALL', '원고대기', '임시저장', '수정필요', '검수완료', '예약발행', '발행완료'].forEach(st => {
         const btn = document.createElement('button');
         btn.type = 'button';
         const active = state.selectedStatus === st;
         btn.className = `px-2.5 py-1.5 rounded-lg font-semibold transition border ${active ? 'bg-blue-600 text-white border-blue-600' : 'bg-white text-slate-600 border-slate-200 hover:bg-slate-50'}`;
-        btn.textContent = st === 'ALL' ? '상태 전체' : st;
+        btn.textContent = st === 'ALL' ? '상태 전체' : (STATUS_BADGE[st] || st);
         btn.addEventListener('click', () => {
           state.selectedStatus = st;
           renderAll();
@@ -387,9 +405,12 @@
         const acc = ACCOUNTS[item.account];
         const card = document.createElement('article');
         const isPublished = item.status === '발행완료';
+        const isNeedsFix = item.status === '수정필요';
         card.className = isPublished
           ? 'tile-card rounded-2xl border border-slate-200 bg-slate-50 overflow-hidden flex flex-col opacity-50 grayscale-[45%] hover:opacity-85 transition-opacity'
-          : 'tile-card rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col';
+          : (isNeedsFix
+            ? 'tile-card rounded-2xl border-2 border-rose-500 ring-2 ring-rose-200 bg-rose-50/30 overflow-hidden flex flex-col'
+            : 'tile-card rounded-2xl border border-slate-200 bg-white overflow-hidden flex flex-col');
 
         card.innerHTML = `
           <!-- 16:9 Thumbnail Preview Area (real thumbUrl replaces inner mockup when connected) -->
@@ -397,7 +418,7 @@
             ${item.thumbUrl ? `<img src="${item.thumbUrl}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-90" loading="lazy" /><div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-black/40"></div>` : ''}
             <div class="relative z-10 flex items-center justify-between gap-1.5">
               <span class="px-2 py-0.5 rounded-md bg-black/40 backdrop-blur-xs text-[11px] font-extrabold">${acc.label} #${item.num} · ${item.time}</span>
-              <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold shadow-xs ${STATUS_STYLE[item.status]}">${item.status}</span>
+              <span class="px-2 py-0.5 rounded-md text-[11px] font-extrabold shadow-xs ${STATUS_STYLE[item.status] || 'bg-slate-600 text-white'}">${STATUS_BADGE[item.status] || item.status}</span>
             </div>
             <div class="my-auto py-1 flex items-center gap-3">
               <div class="w-12 h-12 rounded-xl bg-white/15 backdrop-blur-xs border border-white/25 flex items-center justify-center text-2xl shrink-0 shadow-sm">${item.icon}</div>
@@ -422,11 +443,13 @@
                 <span>글자수 ${item.title.length}자</span>
                 ${item.shop ? '<span class="text-rose-600 font-bold">본인 링크 포함</span>' : `<span>${item.type}</span>`}
               </div>
+              ${(item.fixReason || item.reason) ? `<div class="mt-1 px-2.5 py-1.5 rounded-lg bg-rose-100 border border-rose-200 text-[11px] font-bold text-rose-800 leading-snug break-keep">❌ ${item.fixReason || item.reason}</div>` : ''}
             </div>
 
             <!-- Mobile-Friendly Quick Action Bar -->
-            <div class="grid grid-cols-3 gap-1.5 pt-2 border-t border-slate-100 text-[11px] font-bold">
-              <button type="button" class="quick-copy-title py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white transition">📋 제목복사</button>
+            <div class="grid ${item.youtubeUrl ? 'grid-cols-4' : 'grid-cols-3'} gap-1.5 pt-2 border-t border-slate-100 text-[11px] font-bold">
+              <button type="button" class="quick-copy-title py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white transition">📋 제목</button>
+              ${item.youtubeUrl ? '<button type="button" class="quick-copy-yt py-2 rounded-lg bg-red-600 hover:bg-red-500 text-white transition">▶ 유튜브</button>' : ''}
               <a href="${acc.editorUrl}" target="_blank" rel="noopener noreferrer" class="py-2 rounded-lg bg-blue-50 hover:bg-blue-100 text-blue-700 border border-blue-200 text-center transition">✍️ 에디터</a>
               <button type="button" class="quick-open-modal py-2 rounded-lg bg-slate-100 hover:bg-slate-200 text-slate-700 transition">상세/상태</button>
             </div>
@@ -439,6 +462,12 @@
         card.querySelector('.quick-copy-title').addEventListener('click', () => {
           copyText(item.title, `📋 [${acc.label}] 제목 복사 완료!`);
         });
+        const ytBtn = card.querySelector('.quick-copy-yt');
+        if (ytBtn && item.youtubeUrl) {
+          ytBtn.addEventListener('click', () => {
+            copyText(item.youtubeUrl, `▶ [${acc.label}] 유튜브 URL 복사 완료!`);
+          });
+        }
 
         grid.appendChild(card);
       });
@@ -462,6 +491,22 @@
 
       document.getElementById('btn-open-editor').href = acc.editorUrl;
       document.getElementById('btn-open-blog').href = acc.homeUrl;
+
+      const fixBox = document.getElementById('modal-fix-box');
+      const fixText = item.fixReason || item.reason || '';
+      if (fixText) {
+        fixBox.classList.remove('hidden');
+        document.getElementById('modal-fix-text').textContent = fixText;
+      } else {
+        fixBox.classList.add('hidden');
+      }
+
+      const ytModalBtn = document.getElementById('btn-copy-yt');
+      if (item.youtubeUrl) {
+        ytModalBtn.classList.remove('hidden');
+      } else {
+        ytModalBtn.classList.add('hidden');
+      }
 
       const shopBox = document.getElementById('modal-shop-box');
       if (item.shop) {
@@ -518,11 +563,18 @@
         const remoteMap = json.dates || json;
         if (remoteMap && typeof remoteMap === 'object' && Object.keys(remoteMap).length > 0) {
           DATA_BY_DATE = remoteMap;
+          const remoteVer = String(json.updatedAt || '');
+          const savedVer = localStorage.getItem('blog_man_remote_ver') || '';
+          if (remoteVer && remoteVer !== savedVer) {
+            localStorage.removeItem(STORAGE_KEY);
+            localStorage.setItem('blog_man_remote_ver', remoteVer);
+          } else {
+            loadSavedStatuses();
+          }
           const dateKeys = Object.keys(DATA_BY_DATE).sort();
           if (!DATA_BY_DATE[state.selectedDate] && dateKeys.length > 0) {
             state.selectedDate = dateKeys[dateKeys.length - 1];
           }
-          loadSavedStatuses();
           renderAll();
           if (badge) {
             const updatedAt = json.updatedAt ? ` (${json.updatedAt})` : '';
@@ -580,6 +632,10 @@
     document.getElementById('btn-copy-title').addEventListener('click', () => {
       if (!state.activeItem) return;
       copyText(state.activeItem.title, '📋 제목이 클립보드에 복사되었습니다!');
+    });
+    document.getElementById('btn-copy-yt').addEventListener('click', () => {
+      if (!state.activeItem || !state.activeItem.youtubeUrl) return;
+      copyText(state.activeItem.youtubeUrl, '▶ 공식 유튜브 URL이 복사되었습니다!');
     });
 
     document.getElementById('btn-copy-body').addEventListener('click', () => {
