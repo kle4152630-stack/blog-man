@@ -624,7 +624,7 @@
         "thumbUrl": "./boards/2026-12-14/kswa_5_youth_culture_pass_thumb.png",
         "boardUrl": "./boards/2026-12-14/kswa_5_youth_culture_pass.html",
         "title": "청년문화패스 신청 방법·지원 대상·사용처 총정리, 12월 예산 마감 전 꼭 챙겨야 할 혜택",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "🎟️"
       },
       {
@@ -1041,5 +1041,5 @@
     ]
   },
   "updatedAt": "2026-12-15 07:05",
-  "generatedAt": "2026-12-15T07:05:16"
+  "generatedAt": "2026-12-15T07:05:22"
 }
