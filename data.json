@@ -530,7 +530,7 @@
         "thumbUrl": "./boards/2026-12-14/hs_7_christmas_handcream_thumb.png",
         "boardUrl": "./boards/2026-12-14/hs_7_christmas_handcream_gift.html",
         "title": "같은 핸드크림인데 왜 반응이 다를까? 1만·3만·5만 원대 크리스마스 선물 3가지",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "🎁",
         "youtubeUrl": "https://www.youtube.com/watch?v=B12-p4Hacx4",
         "shop": "hs3619220 본인 링크 3종 묶음 (10~18%)"
@@ -1040,6 +1040,6 @@
       }
     ]
   },
-  "updatedAt": "2026-12-15 07:06",
-  "generatedAt": "2026-12-15T07:06:13"
+  "updatedAt": "2026-12-15 09:05",
+  "generatedAt": "2026-12-15T09:05:05"
 }
