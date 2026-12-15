@@ -639,7 +639,7 @@
         "thumbUrl": "./boards/2026-12-14/kswa_6_lotto_1254_thumb.png",
         "boardUrl": "./boards/2026-12-14/kswa_6_lotto_1254_tax.html",
         "title": "한 곳에서 로또 수동 5건 동시 당첨... 세금 33% 떼고 실제 손에 쥔 금액은?",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "🎰"
       },
       {
@@ -1413,5 +1413,5 @@
     ]
   },
   "updatedAt": "2026-12-15 11:05",
-  "generatedAt": "2026-12-15T11:05:22"
+  "generatedAt": "2026-12-15T11:05:30"
 }
