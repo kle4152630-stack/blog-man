@@ -745,7 +745,7 @@
         "thumbUrl": "./boards/2026-12-14/2026-12-14_google_5_kt_5g_sa_thumb.png",
         "boardUrl": "./boards/2026-12-14/2026-12-14_google_5_kt_5g_sa_guide.html",
         "title": "KT 5G 단독모드(SA) 전환 방법과 배터리·속도 실체감 차이, 지원 단말기·주의사항 총정리",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "📶"
       },
       {
@@ -1041,5 +1041,5 @@
     ]
   },
   "updatedAt": "2026-12-15 09:05",
-  "generatedAt": "2026-12-15T09:05:05"
+  "generatedAt": "2026-12-15T09:05:13"
 }
