@@ -400,7 +400,7 @@
         "thumbUrl": "./boards/2026-12-14/kle_7_possible_love_thumb.png",
         "boardUrl": "./boards/2026-12-14/kle_7_possible_love_review.html",
         "title": "영화 〈가능한 사랑〉 줄거리·결말 해석과 관전 포인트, 관객 평점이 엇갈린 진짜 이유",
-        "status": "예약발행",
+        "status": "발행완료",
         "icon": "📺",
         "youtubeUrl": "https://www.youtube.com/watch?v=W1kDOqqWNiw"
       },
@@ -1413,5 +1413,5 @@
     ]
   },
   "updatedAt": "2026-12-15 11:05",
-  "generatedAt": "2026-12-15T11:05:06"
+  "generatedAt": "2026-12-15T11:05:14"
 }
