@@ -1430,7 +1430,7 @@
         "thumbUrl": "./boards/2026-12-15/google_01_%EB%AA%A8%EB%91%90%EC%9D%98AI%EB%B9%84%EA%B5%90_thumb.jpg",
         "boardUrl": "./boards/2026-12-15/google_01_%EB%AA%A8%EB%91%90%EC%9D%98AI%EB%B9%84%EA%B5%90_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "모두의 AI(12/15 출시) 기능·무료 한도 완벽 분석, 챗GPT·제미나이·클로드와 실사용 차이 비교",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "🌐"
       },
       {
@@ -1784,5 +1784,5 @@
     ]
   },
   "updatedAt": "2026-12-15 17:05",
-  "generatedAt": "2026-12-15T17:05:23"
+  "generatedAt": "2026-12-15T17:05:32"
 }
