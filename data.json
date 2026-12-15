@@ -881,7 +881,7 @@
         "thumbUrl": "./boards/2026-12-14/20261214_sports_6_thumb.png",
         "boardUrl": "./boards/2026-12-14/20261214_sports_6_kim_byunghyun_card.html",
         "title": "야구 카드 한 장이 무려 16억 원? 김병현이 직접 뽑고도 믿지 못한 정체",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "🃏"
       },
       {
@@ -1413,5 +1413,5 @@
     ]
   },
   "updatedAt": "2026-12-15 11:05",
-  "generatedAt": "2026-12-15T11:05:45"
+  "generatedAt": "2026-12-15T11:05:53"
 }
