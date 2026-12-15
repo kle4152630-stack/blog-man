@@ -654,7 +654,7 @@
         "thumbUrl": "./boards/2026-12-14/kswa_7_samsung_q4_dividend_thumb.png",
         "boardUrl": "./boards/2026-12-14/kswa_7_samsung_q4_dividend.html",
         "title": "삼성전자 4분기 배당금 기준일·지급일 총정리, 12월 말 배당락 전 매수 마감일과 세금 계산법",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "📈"
       },
       {
@@ -1413,5 +1413,5 @@
     ]
   },
   "updatedAt": "2026-12-15 11:05",
-  "generatedAt": "2026-12-15T11:05:30"
+  "generatedAt": "2026-12-15T11:05:38"
 }
