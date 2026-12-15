@@ -547,7 +547,7 @@
         "thumbUrl": "./boards/2026-12-14/hs_08_%EB%8B%A4%EB%B9%84%EC%B9%98%EC%BD%98%EC%84%9C%ED%8A%B8_thumb.png",
         "boardUrl": "./boards/2026-12-14/hs_08_%EB%8B%A4%EB%B9%84%EC%B9%98%EC%BD%98%EC%84%9C%ED%8A%B8_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "2026 다비치 콘서트 IN OUR SCENES 셋리스트와 후기, 360도 무대부터 앙코르·게스트까지 총정리",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "👗",
         "youtubeUrl": "https://www.youtube.com/watch?v=IRfrTBAyRb0"
       },
@@ -1784,5 +1784,5 @@
     ]
   },
   "updatedAt": "2026-12-15 13:05",
-  "generatedAt": "2026-12-15T13:05:05"
+  "generatedAt": "2026-12-15T13:05:13"
 }
