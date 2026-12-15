@@ -760,7 +760,7 @@
         "thumbUrl": "./boards/2026-12-14/20261214_google_6_thumb.png",
         "boardUrl": "./boards/2026-12-14/20261214_google_6_sportage_fullchange.html",
         "title": "기아 스포티지 풀체인지 출시 일정·디자인 예상·하이브리드 연비 변화, 현행 모델과 대기 비교",
-        "status": "임시저장",
+        "status": "발행완료",
         "icon": "🚘"
       },
       {
@@ -1413,5 +1413,5 @@
     ]
   },
   "updatedAt": "2026-12-15 11:05",
-  "generatedAt": "2026-12-15T11:05:38"
+  "generatedAt": "2026-12-15T11:05:45"
 }
