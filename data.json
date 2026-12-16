@@ -2113,7 +2113,7 @@
         "thumbUrl": "./boards/2026-12-16/kswa_05_%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84_thumb.png",
         "boardUrl": "./boards/2026-12-16/kswa_05_%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "엠디에스코리아 공모주 확정 공모가 11,500원·상장 일정 총정리, MDS테크와 헷갈리는 이유와 투자 체크포인트",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "📈"
       },
       {
@@ -2528,5 +2528,5 @@
     ]
   },
   "updatedAt": "2026-12-17 07:06",
-  "generatedAt": "2026-12-17T07:06:19"
+  "generatedAt": "2026-12-17T07:06:26"
 }
