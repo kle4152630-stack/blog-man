@@ -2173,7 +2173,7 @@
         "thumbUrl": "./boards/2026-12-16/google_01_ios273_thumb.jpg",
         "boardUrl": "./boards/2026-12-16/google_01_ios273_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "iOS 27.3 업데이트 신기능·배터리 변화 총정리, 아이폰 구형 모델 업그레이드 전 필수 체크 5가지",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "🌐"
       },
       {
@@ -2528,5 +2528,5 @@
     ]
   },
   "updatedAt": "2026-12-16 21:05",
-  "generatedAt": "2026-12-16T21:05:22"
+  "generatedAt": "2026-12-16T21:05:30"
 }
