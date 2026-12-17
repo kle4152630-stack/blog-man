@@ -2829,7 +2829,7 @@
         "thumbUrl": "./boards/2026-12-17/kswa_03_car_tax_thumb.png",
         "boardUrl": "./boards/2026-12-17/kswa_03_car_tax_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "2026년 2기분 자동차세 납부 마감(12/31) 총정리, 위택스 카드 무이자 할인과 2027 연납 일정",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "📈",
         "youtubeUrl": "https://www.youtube.com/watch?v=RcvulVqxWaY"
       },
@@ -3293,5 +3293,5 @@
     ]
   },
   "updatedAt": "2026-12-17 17:05",
-  "generatedAt": "2026-12-17T17:05:06"
+  "generatedAt": "2026-12-17T17:05:14"
 }
