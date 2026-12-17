@@ -2861,7 +2861,7 @@
         "thumbUrl": "./boards/2026-12-17/kswa_05_samsung_dividend_thumb.png",
         "boardUrl": "./boards/2026-12-17/kswa_05_samsung_dividend_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
         "title": "삼성전자 2026 4분기 배당금 기준일·지급일·배당락 총정리, 100주 보유 시 세후 실수령액 계산",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "📈",
         "youtubeUrl": "https://www.youtube.com/watch?v=9fr60R7g40g"
       },
@@ -3293,5 +3293,5 @@
     ]
   },
   "updatedAt": "2026-12-17 21:05",
-  "generatedAt": "2026-12-17T21:05:19"
+  "generatedAt": "2026-12-17T21:05:26"
 }
