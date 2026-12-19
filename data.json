@@ -3684,7 +3684,7 @@
         "thumbUrl": "",
         "boardUrl": "./boards/2026-12-19/kswa_01_%EB%B3%B4%EA%B1%B4%EC%A6%9D%EB%B0%9C%EA%B8%89_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C%20%281%29.html",
         "title": "2026 보건증 발급 방법·비용·유효기간과 e보건소 인터넷 출력 절차",
-        "status": "원고대기",
+        "status": "발행완료",
         "icon": "📈",
         "youtubeUrl": "https://www.youtube.com/watch?v=fGj2soRz4tk"
       },
@@ -4060,5 +4060,5 @@
     ]
   },
   "updatedAt": "2026-12-19 19:05",
-  "generatedAt": "2026-12-19T19:05:29"
+  "generatedAt": "2026-12-19T19:05:37"
 }
