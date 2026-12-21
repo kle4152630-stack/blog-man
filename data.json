@@ -4106,9 +4106,57 @@
         "status": "원고대기",
         "icon": "📈",
         "youtubeUrl": "https://www.youtube.com/watch?v=SbafrqLg1rE"
+      },
+      {
+        "id": "2026-12-21-google-01",
+        "account": "구글",
+        "num": 1,
+        "time": "17:00",
+        "type": "검색형",
+        "cat": "IT·AI·구독 / 정보",
+        "thumbTag": "IT·AI·구독 / 정보",
+        "thumbSub": "나랑 닮은 동물 AI 테스트 …",
+        "thumbUrl": "./boards/2026-12-21/google_01_%EB%82%98%EB%9E%91%EB%8B%AE%EC%9D%80%EB%8F%99%EB%AC%BCAI%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8_thumb.jpg",
+        "boardUrl": "./boards/2026-12-21/google_01_%EB%82%98%EB%9E%91%EB%8B%AE%EC%9D%80%EB%8F%99%EB%AC%BCAI%ED%85%8C%EC%8A%A4%ED%8A%B8%ED%94%84%EB%A1%AC%ED%94%84%ED%8A%B8_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "나랑 닮은 동물 AI 테스트 프롬프트 사용법과 무료 사이트 비교, 1분 완성 가이드",
+        "status": "원고대기",
+        "icon": "🌐",
+        "youtubeUrl": "https://www.youtube.com/watch?v=z8cDVulWHPU"
+      },
+      {
+        "id": "2026-12-21-sports-01",
+        "account": "스포츠",
+        "num": 1,
+        "time": "17:00",
+        "type": "홈판형",
+        "cat": "KBO",
+        "thumbTag": "KBO",
+        "thumbSub": "12년 KIA 떠나 55억? …",
+        "thumbUrl": "./boards/2026-12-21/sports_01_%EA%B9%80%ED%98%B8%EB%A0%B9%ED%82%A4%EC%9B%8055%EC%96%B5FA%EA%B3%84%EC%95%BD_thumb.png",
+        "boardUrl": "./boards/2026-12-21/sports_01_%EA%B9%80%ED%98%B8%EB%A0%B9%ED%82%A4%EC%9B%8055%EC%96%B5FA%EA%B3%84%EC%95%BD_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "12년 KIA 떠나 55억? 김호령 허승필 단장 면담과 키움 FA 계약 확정",
+        "status": "원고대기",
+        "icon": "⚾",
+        "youtubeUrl": "https://www.youtube.com/watch?v=8teVu5jSi0g"
+      },
+      {
+        "id": "2026-12-21-life-01",
+        "account": "라이프",
+        "num": 1,
+        "time": "17:00",
+        "type": "홈판형",
+        "cat": "마트·카페·맛집 신상",
+        "thumbTag": "마트·카페·맛집 신상",
+        "thumbSub": "강주은 빵·볼콘 빵 왜 난리일…",
+        "thumbUrl": "./boards/2026-12-21/life_01_%EA%B0%95%EC%A3%BC%EC%9D%80%EB%B9%B5%EB%B3%BC%EC%BD%98%EB%B9%B5%ED%8C%90%EB%A7%A4%EC%B2%98%EA%B0%80%EA%B2%A9_thumb.png",
+        "boardUrl": "./boards/2026-12-21/life_01_%EA%B0%95%EC%A3%BC%EC%9D%80%EB%B9%B5%EB%B3%BC%EC%BD%98%EB%B9%B5%ED%8C%90%EB%A7%A4%EC%B2%98%EA%B0%80%EA%B2%A9_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "강주은 빵·볼콘 빵 왜 난리일까? 판매처·가격·주문 방법과 솔직 후기 포인트",
+        "status": "원고대기",
+        "icon": "🛒",
+        "youtubeUrl": "https://www.youtube.com/watch?v=yS1NiTDqEg8"
       }
     ]
   },
-  "updatedAt": "2026-12-21 15:01",
-  "generatedAt": "2026-12-21T15:01:41"
+  "updatedAt": "2026-12-21 15:08",
+  "generatedAt": "2026-12-21T15:08:11"
 }
