@@ -4057,8 +4057,58 @@
         "icon": "🛒",
         "shop": "본인 계정 쇼핑 링크 포함"
       }
+    ],
+    "2026-12-21": [
+      {
+        "id": "2026-12-21-kle-01",
+        "account": "kle",
+        "num": 1,
+        "time": "17:00",
+        "type": "홈판형",
+        "cat": "드라마·방송",
+        "thumbTag": "드라마·방송",
+        "thumbSub": "엄마 장례식장에 김석훈이.. …",
+        "thumbUrl": "./boards/2026-12-21/kle_01_%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%EA%B9%80%EC%84%9D%ED%9B%88%EC%B0%A8%EC%9D%80%EA%B2%BD%EC%B9%9C%EB%B6%80%EC%9D%98%ED%98%B9_thumb.png",
+        "boardUrl": "./boards/2026-12-21/kle_01_%EA%B5%BF%ED%8C%8C%ED%8A%B8%EB%84%882%EA%B9%80%EC%84%9D%ED%9B%88%EC%B0%A8%EC%9D%80%EA%B2%BD%EC%B9%9C%EB%B6%80%EC%9D%98%ED%98%B9_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "엄마 장례식장에 김석훈이.. 차은경 친부 의혹 10회 복선은?",
+        "status": "원고대기",
+        "icon": "📺",
+        "youtubeUrl": "https://www.youtube.com/watch?v=j8-0JtD9vxc"
+      },
+      {
+        "id": "2026-12-21-hs-01",
+        "account": "hs",
+        "num": 1,
+        "time": "17:00",
+        "type": "홈판형",
+        "cat": "이슈·패션",
+        "thumbTag": "이슈·패션",
+        "thumbSub": "200억 기부했는데 3.8억 …",
+        "thumbUrl": "./boards/2026-12-21/hs_01_%EC%9E%A5%EB%82%98%EB%9D%BC200%EC%96%B5%EA%B8%B0%EB%B6%80%EB%8C%80%EC%B6%9C%EC%83%81%ED%99%98_thumb.png",
+        "boardUrl": "./boards/2026-12-21/hs_01_%EC%9E%A5%EB%82%98%EB%9D%BC200%EC%96%B5%EA%B8%B0%EB%B6%80%EB%8C%80%EC%B6%9C%EC%83%81%ED%99%98_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "200억 기부했는데 3.8억 대출 23년.. 장나라에 감탄 쏟은 이유",
+        "status": "원고대기",
+        "icon": "👗",
+        "youtubeUrl": "https://www.youtube.com/watch?v=PS1Ut2XC-2o"
+      },
+      {
+        "id": "2026-12-21-kswa-01",
+        "account": "kswa",
+        "num": 1,
+        "time": "17:00",
+        "type": "홈판형",
+        "cat": "생활경제·세금",
+        "thumbTag": "생활경제·세금",
+        "thumbSub": "2027 정년연장 핵심 쟁점과…",
+        "thumbUrl": "./boards/2026-12-21/kswa_01_2027%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%ED%95%B5%EC%8B%AC%EC%9F%81%EC%A0%90_thumb.png",
+        "boardUrl": "./boards/2026-12-21/kswa_01_2027%EC%A0%95%EB%85%84%EC%97%B0%EC%9E%A5%ED%95%B5%EC%8B%AC%EC%9F%81%EC%A0%90_%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4%EB%B3%B4%EB%93%9C.html",
+        "title": "2027 정년연장 핵심 쟁점과 단계적 적용 시점, 4050 직장인 체크포인트",
+        "status": "원고대기",
+        "icon": "📈",
+        "youtubeUrl": "https://www.youtube.com/watch?v=SbafrqLg1rE"
+      }
     ]
   },
-  "updatedAt": "2026-12-21 09:27",
-  "generatedAt": "2026-12-21T09:27:33"
+  "updatedAt": "2026-12-21 15:01",
+  "generatedAt": "2026-12-21T15:01:41"
 }
